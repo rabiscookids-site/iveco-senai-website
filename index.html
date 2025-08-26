@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no, user-scalable=yes">
+    <title>Iveco + SENAI - Inovação e Sustentabilidade</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css?v=16">
+</head>
+<body>
+    <!-- Fixed Navigation Menu -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h3>Iveco + SENAI</h3>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#como-funciona" class="nav-link">Como Funciona</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#transparencia" class="nav-link">Transparência</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#ranking" class="nav-link">Ranking</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contato" class="nav-link">Contato</a>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <button class="login-demo-btn" onclick="showLoginModal()">
+                    <i class="fas fa-user"></i>
+                    Login
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <div class="hero-particle"></div>
+            <div class="hero-particle"></div>
+            <div class="hero-particle"></div>
+            <div class="hero-wave"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-handshake"></i>
+                    <span>Parceria Iveco + SENAI</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-highlight">Inovação</span> e 
+                    <span class="title-highlight">Sustentabilidade</span> 
+                    no Setor Automotivo
+                </h1>
+                <p class="hero-subtitle">
+                    Transformando o futuro da mobilidade através de tecnologias limpas e parcerias estratégicas 
+                    para um mundo mais sustentável e eficiente. Juntos, construímos soluções que revolucionam 
+                    a indústria automotiva brasileira.
+                </p>
+                <div class="hero-metrics">
+                    <div class="metric-item">
+                        <span class="metric-number">30%</span>
+                        <span class="metric-label">Redução CO2</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-number">50+</span>
+                        <span class="metric-label">Parceiros</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-number">100+</span>
+                        <span class="metric-label">Profissionais</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <button class="cta-button primary" onclick="scrollToSection('sobre')">
+                        <i class="fas fa-rocket"></i>
+                        Conheça Nosso Projeto
+                    </button>
+                    <button class="cta-button secondary" onclick="scrollToSection('dashboard-mensal')">
+                        <i class="fas fa-chart-bar"></i>
+                        Ver Dashboard
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-graphic">
+                    <div class="central-icon">
+                        <img src="images/iveco_senai_logo.png" alt="Iveco + SENAI Logo" class="logo-image">
+                    </div>
+                    <div class="floating-card sustainability">
+                        <div class="card-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <span>Sustentabilidade</span>
+                        <div class="card-value">82%</div>
+                    </div>
+                    <div class="floating-card innovation">
+                        <div class="card-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <span>Inovação</span>
+                        <div class="card-value">95%</div>
+                    </div>
+                    <div class="floating-card growth">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <span>Crescimento</span>
+                        <div class="card-value">+26%</div>
+                    </div>
+                    <div class="floating-card efficiency">
+                        <div class="card-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <span>Eficiência</span>
+                        <div class="card-value">73%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre o Projeto</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Parceria Estratégica Iveco + SENAI</h3>
+                    <p>
+                        Nossa iniciativa representa uma aliança poderosa entre a expertise industrial da Iveco 
+                        e a excelência educacional do SENAI, focada na descarbonização do setor automotivo 
+                        e na promoção de práticas sustentáveis.
+                    </p>
+                    <p>
+                        Através desta parceria, desenvolvemos soluções inovadoras que reduzem emissões de carbono, 
+                        otimizam processos produtivos e capacitam profissionais para o futuro da mobilidade sustentável.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Fornecedores Parceiros</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">30%</span>
+                            <span class="stat-label">Redução de Emissões</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Profissionais Capacitados</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/project_visualization.png" alt="Visualização do Projeto - Instalação Automotiva Sustentável" class="project-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works Section -->
+    <section id="como-funciona" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Como Funciona</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">
+                    Processo completo de rastreabilidade e monitoramento de emissões em 4 etapas simples
+                </p>
+            </div>
+            <div class="process-steps">
+                <div class="step-item">
+                    <div class="step-number">
+                        <span>1</span>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h3>Registro do Lote</h3>
+                        <p>Cada produto recebe uma identificação única com dados de origem, materiais utilizados e características técnicas.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">
+                        <span>2</span>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Transporte Monitorado</h3>
+                        <p>Acompanhamento em tempo real da logística com sensores IoT que medem consumo de combustível e rotas otimizadas.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">
+                        <span>3</span>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Cálculo de Emissões</h3>
+                        <p>Algoritmos avançados calculam automaticamente a pegada de carbono considerando todos os fatores da cadeia produtiva.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">
+                        <span>4</span>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Relatórios & Ranking</h3>
+                        <p>Geração de relatórios ESG detalhados e ranking de fornecedores baseado em critérios de sustentabilidade.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparency Section -->
+    <section id="transparencia" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Transparência</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">
+                    Acompanhe nossos compromissos ESG e relatórios de sustentabilidade em tempo real
+                </p>
+            </div>
+            <div class="transparency-grid">
+                <!-- Carbon Passport Card -->
+                <div class="transparency-card passport-card">
+                    <div class="card-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3 class="card-title">Passaporte de Carbono</h3>
+                    <p class="card-description">
+                        Rastreamento completo das emissões de CO2 em toda a cadeia produtiva
+                    </p>
+                    <div class="passport-demo">
+                        <div class="passport-header">
+                            <span class="passport-id">ID: #IVC-2025-001</span>
+                            <span class="passport-status verified">Verificado</span>
+                        </div>
+                        <div class="passport-qr">
+                            <div class="qr-code-mock">
+                                <div class="qr-squares">
+                                    <div class="qr-square"></div>
+                                    <div class="qr-square"></div>
+                                    <div class="qr-square filled"></div>
+                                    <div class="qr-square"></div>
+                                    <div class="qr-square filled"></div>
+                                    <div class="qr-square filled"></div>
+                                    <div class="qr-square"></div>
+                                    <div class="qr-square filled"></div>
+                                    <div class="qr-square"></div>
+                                </div>
+                            </div>
+                            <span class="qr-label">Escanear para Detalhes</span>
+                        </div>
+                        <div class="passport-info">
+                            <div class="info-item">
+                                <span class="label">CO2 Total:</span>
+                                <span class="value">2.4t</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="label">Eficiência:</span>
+                                <span class="value">95%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emissions Report Card -->
+                <div class="transparency-card compact-card">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3 class="card-title">Relatórios de Emissões</h3>
+                    <p class="card-description">
+                        Dados mensais e anuais sobre nossa pegada de carbono
+                    </p>
+                    <div class="compact-placeholder">
+                        <div class="mini-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">1,085t</span>
+                                <span class="stat-label">CO2 Atual</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">-12%</span>
+                                <span class="stat-label">vs Mês Ant.</span>
+                            </div>
+                        </div>
+                        <div class="quick-chart">
+                            <div class="chart-bars">
+                                <div class="bar" style="height: 60%"></div>
+                                <div class="bar" style="height: 45%"></div>
+                                <div class="bar" style="height: 70%"></div>
+                                <div class="bar" style="height: 35%"></div>
+                                <div class="bar" style="height: 50%"></div>
+                                <div class="bar" style="height: 30%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ESG Commitments Card -->
+                <div class="transparency-card esg-card">
+                    <div class="card-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="card-title">Compromissos ESG</h3>
+                    <p class="card-description">
+                        Metas ambientais, sociais e de governança estabelecidas e seu progresso
+                    </p>
+                    <div class="esg-goals-panel">
+                        <div class="goals-header">
+                            <span class="panel-title">Painel de Metas</span>
+                            <span class="progress-indicator">75% concluído</span>
+                        </div>
+                        <div class="goals-list">
+                            <div class="goal-item">
+                                <div class="goal-status completed"></div>
+                                <span class="goal-text">Reduzir emissões em 30%</span>
+                                <span class="goal-progress">✓</span>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-status in-progress"></div>
+                                <span class="goal-text">100% energia renovável</span>
+                                <span class="goal-progress">82%</span>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-status completed"></div>
+                                <span class="goal-text">Certificação ISO 14001</span>
+                                <span class="goal-progress">✓</span>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-status pending"></div>
+                                <span class="goal-text">Zero resíduos 2026</span>
+                                <span class="goal-progress">45%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sustainability Metrics Card -->
+                <div class="transparency-card metrics-card">
+                    <div class="card-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="card-title">Métricas de Sustentabilidade</h3>
+                    <p class="card-description">
+                        Indicadores-chave de performance ambiental e sustentável
+                    </p>
+                    <div class="sustainability-dashboard">
+                        <div class="dashboard-header">
+                            <span class="dashboard-title">Dashboard em Tempo Real</span>
+                            <div class="live-indicator">
+                                <div class="pulse-dot"></div>
+                                <span>Ao vivo</span>
+                            </div>
+                        </div>
+                        <div class="metrics-grid">
+                            <div class="metric-item">
+                                <div class="metric-icon">🌱</div>
+                                <div class="metric-value">1,125t</div>
+                                <div class="metric-label">CO2 Reduzido</div>
+                                <div class="metric-trend positive">+12%</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-icon">⚡</div>
+                                <div class="metric-value">82%</div>
+                                <div class="metric-label">Energia Verde</div>
+                                <div class="metric-trend positive">+8%</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-icon">♻️</div>
+                                <div class="metric-value">95%</div>
+                                <div class="metric-label">Reciclagem</div>
+                                <div class="metric-trend positive">+5%</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-icon">💧</div>
+                                <div class="metric-value">67%</div>
+                                <div class="metric-label">Água Poupada</div>
+                                <div class="metric-trend neutral">0%</div>
+                            </div>
+                        </div>
+                        <div class="dashboard-footer">
+                            <span class="update-time">Atualizado há 2 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ranking Section -->
+    <section id="ranking" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ranking de Fornecedores</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">
+                    Avaliação dos nossos parceiros baseada em critérios de sustentabilidade e emissões
+                </p>
+            </div>
+            <div class="ranking-container">
+                <div class="ranking-table">
+                    <div class="table-header">
+                        <div class="table-row">
+                            <div class="table-cell">Posição</div>
+                            <div class="table-cell">Fornecedor</div>
+                            <div class="table-cell">Nível de Emissões</div>
+                            <div class="table-cell">Pontuação ESG</div>
+                            <div class="table-cell">Status</div>
+                        </div>
+                    </div>
+                    <div class="table-body">
+                        <div class="table-row supplier-row">
+                            <div class="table-cell position">
+                                <div class="driver-profile">
+                                    <img src="images/Professional_truck_driver_portrait_f93445df.png?v=2" alt="Carlos Silva" class="driver-photo">
+                                    <span class="rank-number gold-rank">1</span>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <div class="supplier-info">
+                                    <span class="supplier-name">Carlos Silva</span>
+                                    <span class="supplier-category">Caminhoneiro - Componentes Eletrônicos</span>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <span class="emission-level low">Baixas Emissões</span>
+                            </div>
+                            <div class="table-cell">
+                                <span class="esg-score">95/100</span>
+                            </div>
+                            <div class="table-cell">
+                                <span class="status-badge excellent">Excelente</span>
+                            </div>
+                        </div>
+                        
+                        <div class="table-row supplier-row">
+                            <div class="table-cell position">
+                                <div class="driver-profile">
+                                    <img src="images/Female_truck_driver_portrait_df56152d.png?v=2" alt="Maria Santos" class="driver-photo">
+                                    <span class="rank-number silver-rank">2</span>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <div class="supplier-info">
+                                    <span class="supplier-name">Maria Santos</span>
+                                    <span class="supplier-category">Caminhoneira - Sistemas de Propulsão</span>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <span class="emission-level low">Baixas Emissões</span>
+                            </div>
+                            <div class="table-cell">
+                                <span class="esg-score">88/100</span>
+                            </div>
+                            <div class="table-cell">
+                                <span class="status-badge good">Muito Bom</span>
+                            </div>
+                        </div>
+                        
+                        <div class="table-row supplier-row">
+                            <div class="table-cell position">
+                                <div class="driver-profile">
+                                    <img src="images/Young_truck_driver_portrait_8edfc0b9.png?v=2" alt="João Oliveira" class="driver-photo">
+                                    <span class="rank-number bronze-rank">3</span>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <div class="supplier-info">
+                                    <span class="supplier-name">João Oliveira</span>
+                                    <span class="supplier-category">Caminhoneiro - Materiais Sustentáveis</span>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <span class="emission-level medium">Médias Emissões</span>
+                            </div>
+                            <div class="table-cell">
+                                <span class="esg-score">82/100</span>
+                            </div>
+                            <div class="table-cell">
+                                <span class="status-badge good">Bom</span>
+                            </div>
+                        </div>
+                        
+                        <div class="table-row supplier-row">
+                            <div class="table-cell position">
+                                <div class="driver-profile">
+                                    <img src="images/Experienced_truck_driver_portrait_21059031.png?v=2" alt="Roberto Lima" class="driver-photo">
+                                    <span class="rank-number gray-rank">4</span>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <div class="supplier-info">
+                                    <span class="supplier-name">Roberto Lima</span>
+                                    <span class="supplier-category">Caminhoneiro - Logística Verde</span>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <span class="emission-level medium">Médias Emissões</span>
+                            </div>
+                            <div class="table-cell">
+                                <span class="esg-score">76/100</span>
+                            </div>
+                            <div class="table-cell">
+                                <span class="status-badge satisfactory">Satisfatório</span>
+                            </div>
+                        </div>
+                        
+                        <div class="table-row supplier-row">
+                            <div class="table-cell position">
+                                <div class="driver-profile">
+                                    <img src="images/Smiling_truck_driver_portrait_20cad2b0.png?v=2" alt="André Costa" class="driver-photo">
+                                    <span class="rank-number gray-rank">5</span>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <div class="supplier-info">
+                                    <span class="supplier-name">André Costa</span>
+                                    <span class="supplier-category">Caminhoneiro - Manufatura</span>
+                                </div>
+                            </div>
+                            <div class="table-cell">
+                                <span class="emission-level high">Altas Emissões</span>
+                            </div>
+                            <div class="table-cell">
+                                <span class="esg-score">65/100</span>
+                            </div>
+                            <div class="table-cell">
+                                <span class="status-badge improvement">Em Melhoria</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monthly Dashboard Section -->
+    <section id="dashboard-mensal" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Dashboard Mensal - Janeiro 2025</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">
+                    Métricas atualizadas em tempo real sobre emissões, energia e recursos utilizados
+                </p>
+                <div class="last-update">
+                    <i class="fas fa-clock"></i>
+                    <span>Última atualização: 25 de Janeiro, 2025 - 09:15h</span>
+                </div>
+            </div>
+            
+            <!-- Key Performance Indicators -->
+            <div class="kpi-grid">
+                <div class="kpi-card primary">
+                    <div class="kpi-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <h3>Emissões CO2</h3>
+                        <div class="kpi-value">1,125t</div>
+                        <div class="kpi-change positive">
+                            <i class="fas fa-arrow-down"></i>
+                            <span>-18% vs Dez/2024</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="kpi-card success">
+                    <div class="kpi-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <h3>Energia Renovável</h3>
+                        <div class="kpi-value">82%</div>
+                        <div class="kpi-change positive">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>+4% vs Dez/2024</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="kpi-card warning">
+                    <div class="kpi-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <h3>Resíduos Reciclados</h3>
+                        <div class="kpi-value">94%</div>
+                        <div class="kpi-change positive">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>+2% vs Dez/2024</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="kpi-card info">
+                    <div class="kpi-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <div class="kpi-content">
+                        <h3>Economia de Água</h3>
+                        <div class="kpi-value">16,780L</div>
+                        <div class="kpi-change positive">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>+9% vs Dez/2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Section -->
+            <div class="dashboard-charts">
+                <div class="chart-container">
+                    <div class="chart-header">
+                        <h3>Emissões de CO2 - Últimos 6 Meses</h3>
+                        <div class="chart-period-controls">
+                            <button class="period-btn active" data-period="6">6 Meses</button>
+                            <button class="period-btn" data-period="12">12 Meses</button>
+                            <button class="period-btn" data-period="annual">Anual</button>
+                        </div>
+                    </div>
+                    <div class="chart-area">
+                        <canvas id="emissionsChart" width="400" height="200"></canvas>
+                        <div class="chart-legend">
+                            <div class="legend-item">
+                                <span class="legend-color" style="background: var(--primary-blue);"></span>
+                                <span>Meta Mensal</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color" style="background: var(--primary-green);"></span>
+                                <span>Emissões Reais</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <div class="chart-header">
+                        <h3>Consumo Energético por Fonte</h3>
+                        <div class="period-selector">
+                            <span>Janeiro 2025</span>
+                        </div>
+                    </div>
+                    <div class="chart-area energy-chart">
+                        <div class="chart-left">
+                            <canvas id="energyChart" width="300" height="300"></canvas>
+                        </div>
+                        <div class="energy-breakdown">
+                            <div class="energy-item">
+                                <span class="energy-color solar"></span>
+                                <span class="energy-name">Solar</span>
+                                <span class="energy-percentage">48%</span>
+                            </div>
+                            <div class="energy-item">
+                                <span class="energy-color wind"></span>
+                                <span class="energy-name">Eólica</span>
+                                <span class="energy-percentage">24%</span>
+                            </div>
+                            <div class="energy-item">
+                                <span class="energy-color hydro"></span>
+                                <span class="energy-name">Hidrelétrica</span>
+                                <span class="energy-percentage">10%</span>
+                            </div>
+                            <div class="energy-item">
+                                <span class="energy-color conventional"></span>
+                                <span class="energy-name">Convencional</span>
+                                <span class="energy-percentage">18%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Monthly Metrics Table -->
+            <div class="metrics-table-container">
+                <div class="table-header">
+                    <h3>Métricas Detalhadas - Janeiro 2025</h3>
+                    <div class="export-buttons">
+                        <a href="pdfs/metricas_detalhadas_janeiro_2025.pdf" class="export-btn" download="Metricas_Detalhadas_Janeiro_2025_Iveco_SENAI.pdf">
+                            <i class="fas fa-download"></i>
+                            Exportar PDF
+                        </a>
+                        <button class="export-btn" id="exportExcelBtn">
+                            <i class="fas fa-file-excel"></i>
+                            Exportar Excel
+                        </button>
+                    </div>
+                </div>
+                <div class="responsive-table">
+                    <table class="metrics-table">
+                        <thead>
+                            <tr>
+                                <th>Métrica</th>
+                                <th>Janeiro 2025</th>
+                                <th>Dezembro 2024</th>
+                                <th>Variação</th>
+                                <th>Meta Mensal</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="metric-name">
+                                    <i class="fas fa-smog"></i>
+                                    Emissões CO2 (toneladas)
+                                </td>
+                                <td class="metric-current">1,125</td>
+                                <td class="metric-previous">1,247</td>
+                                <td class="metric-change positive">-18%</td>
+                                <td class="metric-target">1,100</td>
+                                <td class="metric-status good">Próximo da Meta</td>
+                            </tr>
+                            <tr>
+                                <td class="metric-name">
+                                    <i class="fas fa-solar-panel"></i>
+                                    Energia Renovável (%)
+                                </td>
+                                <td class="metric-current">82%</td>
+                                <td class="metric-previous">78%</td>
+                                <td class="metric-change positive">+4%</td>
+                                <td class="metric-target">80%</td>
+                                <td class="metric-status excellent">Meta Atingida</td>
+                            </tr>
+                            <tr>
+                                <td class="metric-name">
+                                    <i class="fas fa-recycle"></i>
+                                    Taxa de Reciclagem (%)
+                                </td>
+                                <td class="metric-current">94%</td>
+                                <td class="metric-previous">92%</td>
+                                <td class="metric-change positive">+2%</td>
+                                <td class="metric-target">93%</td>
+                                <td class="metric-status excellent">Meta Atingida</td>
+                            </tr>
+                            <tr>
+                                <td class="metric-name">
+                                    <i class="fas fa-tint"></i>
+                                    Economia de Água (litros)
+                                </td>
+                                <td class="metric-current">16,780</td>
+                                <td class="metric-previous">15,432</td>
+                                <td class="metric-change positive">+9%</td>
+                                <td class="metric-target">16,000</td>
+                                <td class="metric-status excellent">Meta Superada</td>
+                            </tr>
+                            <tr>
+                                <td class="metric-name">
+                                    <i class="fas fa-truck"></i>
+                                    Transporte Verde (%)
+                                </td>
+                                <td class="metric-current">73%</td>
+                                <td class="metric-previous">67%</td>
+                                <td class="metric-change positive">+6%</td>
+                                <td class="metric-target">70%</td>
+                                <td class="metric-status excellent">Meta Atingida</td>
+                            </tr>
+                            <tr>
+                                <td class="metric-name">
+                                    <i class="fas fa-tree"></i>
+                                    Árvores Plantadas
+                                </td>
+                                <td class="metric-current">1,567</td>
+                                <td class="metric-previous">1,245</td>
+                                <td class="metric-change positive">+26%</td>
+                                <td class="metric-target">1,500</td>
+                                <td class="metric-status excellent">Meta Superada</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Action Items -->
+            <div class="action-items">
+                <div class="section-header">
+                    <h3>Ações Prioritárias para Fevereiro 2025</h3>
+                </div>
+                <div class="action-grid">
+                    <div class="action-card high">
+                        <div class="action-priority">Alta Prioridade</div>
+                        <h4>Atingir Meta CO2</h4>
+                        <p>Implementar sistema de compensação de carbono para alcançar meta de 1,100t</p>
+                        <div class="action-deadline">
+                            <i class="fas fa-calendar"></i>
+                            <span>Prazo: 15/10/2025</span>
+                        </div>
+                    </div>
+                    <div class="action-card medium">
+                        <div class="action-priority">Média Prioridade</div>
+                        <h4>Manter Energia Renovável</h4>
+                        <p>Otimizar sistema de energia solar para manter 82% de energia renovável</p>
+                        <div class="action-deadline">
+                            <i class="fas fa-calendar"></i>
+                            <span>Prazo: 28/12/2025</span>
+                        </div>
+                    </div>
+                    <div class="action-card low">
+                        <div class="action-priority">Baixa Prioridade</div>
+                        <h4>Expandir Reciclagem</h4>
+                        <p>Implementar novos programas para manter 94% de taxa de reciclagem</p>
+                        <div class="action-deadline">
+                            <i class="fas fa-calendar"></i>
+                            <span>Prazo: 05/06/2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESG Reports Section -->
+    <section id="relatorios-esg" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Relatórios ESG</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">
+                    Acompanhe nossos relatórios de sustentabilidade e impacto ambiental, social e de governança
+                </p>
+            </div>
+            <div class="reports-grid">
+                <div class="report-card">
+                    <div class="report-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Relatório Anual 2024</h3>
+                    <p>Compilado completo das ações de sustentabilidade e resultados alcançados no ano.</p>
+                    <div class="report-stats">
+                        <span class="stat-item">25% redução CO2</span>
+                        <span class="stat-item">50+ projetos</span>
+                    </div>
+                    <a href="pdfs/relatorio_anual_2024.pdf" class="report-link" download="Relatorio_Anual_2024_Iveco_SENAI.pdf">Baixar PDF <i class="fas fa-download"></i></a>
+                </div>
+                <div class="report-card">
+                    <div class="report-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Dashboard Mensal</h3>
+                    <p>Métricas atualizadas mensalmente sobre emissões, energia e recursos utilizados.</p>
+                    <div class="report-stats">
+                        <span class="stat-item">Última atualização: Jan/2025</span>
+                    </div>
+                    <a href="#dashboard-mensal" class="report-link">Visualizar <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                <div class="report-card">
+                    <div class="report-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Certificações Ambientais</h3>
+                    <p>Documentação de todas as certificações ambientais e padrões de qualidade obtidos.</p>
+                    <div class="report-stats">
+                        <span class="stat-item">ISO 14001</span>
+                        <span class="stat-item">ABNT NBR</span>
+                    </div>
+                    <a href="pdfs/certificacoes_ambientais_2024.pdf" class="report-link" download="Certificacoes_Ambientais_2024_Iveco_SENAI.pdf">Ver Certificados <i class="fas fa-certificate"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Environmental Commitments Section -->
+    <section id="compromissos-ambientais" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Compromissos Ambientais</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">
+                    Nossas metas e compromissos para um futuro mais sustentável e responsável
+                </p>
+            </div>
+            <div class="commitments-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">2024</div>
+                    <div class="timeline-content">
+                        <h3>Neutralidade de Carbono</h3>
+                        <p>Compromisso de alcançar a neutralidade de carbono em toda a cadeia produtiva até o final de 2024.</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                        <span class="progress-text">75% concluído</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">2025</div>
+                    <div class="timeline-content">
+                        <h3>Energia 100% Renovável</h3>
+                        <p>Transição completa para fontes de energia renovável em todas as operações.</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 60%"></div>
+                        </div>
+                        <span class="progress-text">60% concluído</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">2026</div>
+                    <div class="timeline-content">
+                        <h3>Zero Resíduos</h3>
+                        <p>Implementação de ciclo fechado de produção com zero desperdício e resíduos.</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 40%"></div>
+                        </div>
+                        <span class="progress-text">40% concluído</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certificacoes" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Certificações</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">
+                    Reconhecimentos e certificações que validam nosso compromisso com a sustentabilidade
+                </p>
+            </div>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-badge">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>ISO 14001:2015</h3>
+                    <p>Sistema de Gestão Ambiental</p>
+                    <span class="cert-date">Válida até: 2026</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-badge">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>ABNT NBR 16001</h3>
+                    <p>Responsabilidade Social</p>
+                    <span class="cert-date">Válida até: 2025</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-badge">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Selo Verde SENAI</h3>
+                    <p>Produção Sustentável</p>
+                    <span class="cert-date">Válida até: 2027</span>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-badge">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Carbon Trust Standard</h3>
+                    <p>Pegada de Carbono</p>
+                    <span class="cert-date">Válida até: 2025</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carbon Goals Section -->
+    <section id="metas-carbono" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Metas de Carbono</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">
+                    Objetivos específicos para redução de emissões e neutralização da pegada de carbono
+                </p>
+            </div>
+            <div class="carbon-goals-container">
+                <div class="goal-summary">
+                    <div class="summary-card">
+                        <h3>Meta Principal 2024</h3>
+                        <div class="carbon-number">-30%</div>
+                        <p>Redução de emissões de CO2 comparado a 2023</p>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Carbono Neutralizado</h3>
+                        <div class="carbon-number">1,250t</div>
+                        <p>Toneladas de CO2 compensadas este ano</p>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Fornecedores Engajados</h3>
+                        <div class="carbon-number">85%</div>
+                        <p>Da cadeia de suprimentos com metas de carbono</p>
+                    </div>
+                </div>
+                <div class="goals-list">
+                    <div class="goal-item">
+                        <div class="goal-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <div class="goal-content">
+                            <h4>Produção Limpa</h4>
+                            <p>Reduzir emissões diretas da produção em 40% até 2025</p>
+                            <div class="goal-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 65%"></div>
+                                </div>
+                                <span>65% alcançado</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <div class="goal-content">
+                            <h4>Logística Verde</h4>
+                            <p>Transporte 100% com veículos de baixa emissão até 2026</p>
+                            <div class="goal-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 45%"></div>
+                                </div>
+                                <span>45% alcançado</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-icon">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <div class="goal-content">
+                            <h4>Compensação Ambiental</h4>
+                            <p>Plantar 10.000 árvores para compensação de carbono</p>
+                            <div class="goal-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 78%"></div>
+                                </div>
+                                <span>7,800 árvores plantadas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section id="parceiros" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossos Parceiros</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">
+                    Colaboramos com organizações líderes para promover inovação e sustentabilidade
+                </p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-category">
+                    <h3>Parceiros Principais</h3>
+                    <div class="partner-logos">
+                        <div class="partner-card">
+                            <div class="partner-logo">
+                                <i class="fas fa-truck-pickup"></i>
+                            </div>
+                            <h4>Iveco</h4>
+                            <p>Líder mundial em veículos comerciais sustentáveis e tecnologias de transporte limpo.</p>
+                            <a href="#" class="partner-link">Saiba mais</a>
+                        </div>
+                        <div class="partner-card">
+                            <div class="partner-logo">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h4>SENAI</h4>
+                            <p>Referência em educação profissional e inovação tecnológica no Brasil.</p>
+                            <a href="#" class="partner-link">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="partner-category">
+                    <h3>Fornecedores Certificados</h3>
+                    <div class="supplier-grid">
+                        <div class="supplier-item">
+                            <i class="fas fa-microchip"></i>
+                            <span>Tecnologia Verde Ltda.</span>
+                        </div>
+                        <div class="supplier-item">
+                            <i class="fas fa-battery-three-quarters"></i>
+                            <span>EcoEnergy Solutions</span>
+                        </div>
+                        <div class="supplier-item">
+                            <i class="fas fa-solar-panel"></i>
+                            <span>Solar Tech Brasil</span>
+                        </div>
+                        <div class="supplier-item">
+                            <i class="fas fa-wind"></i>
+                            <span>Energia Eólica S/A</span>
+                        </div>
+                        <div class="supplier-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>BioCombustíveis SP</span>
+                        </div>
+                        <div class="supplier-item">
+                            <i class="fas fa-recycle"></i>
+                            <span>Reciclagem Avançada</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="partner-category">
+                    <h3>Instituições Parceiras</h3>
+                    <div class="institution-list">
+                        <div class="institution-item">
+                            <i class="fas fa-university"></i>
+                            <div>
+                                <h4>Universidade de São Paulo (USP)</h4>
+                                <p>Pesquisa em tecnologias limpas e sustentabilidade</p>
+                            </div>
+                        </div>
+                        <div class="institution-item">
+                            <i class="fas fa-flask"></i>
+                            <div>
+                                <h4>Instituto de Pesquisas Tecnológicas (IPT)</h4>
+                                <p>Desenvolvimento de soluções inovadoras</p>
+                            </div>
+                        </div>
+                        <div class="institution-item">
+                            <i class="fas fa-globe-americas"></i>
+                            <div>
+                                <h4>Ministério do Meio Ambiente</h4>
+                                <p>Alinhamento com políticas ambientais nacionais</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Entre em Contato</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">
+                    Quer saber mais sobre nossa iniciativa? Entre em contato conosco
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Endereço</h4>
+                            <p>Centro de Inovação Iveco + SENAI<br>São Paulo, SP</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefone</h4>
+                            <p>(11) 1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>E-mail</h4>
+                            <p>contato@ivecosenai.com.br</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Iveco + SENAI</h3>
+                    <p>Inovação e sustentabilidade para um futuro mais verde no setor automotivo.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#transparencia">Transparência</a></li>
+                        <li><a href="#ranking">Ranking</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Sustentabilidade</h4>
+                    <ul class="footer-links">
+                        <li><a href="#relatorios-esg">Relatórios ESG</a></li>
+                        <li><a href="#compromissos-ambientais">Compromissos Ambientais</a></li>
+                        <li><a href="#certificacoes">Certificações</a></li>
+                        <li><a href="#metas-carbono">Metas de Carbono</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Parceiros</h4>
+                    <ul class="footer-links">
+                        <li><a href="#parceiros">Iveco</a></li>
+                        <li><a href="#parceiros">SENAI</a></li>
+                        <li><a href="#parceiros">Fornecedores</a></li>
+                        <li><a href="#parceiros">Instituições</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Iveco + SENAI. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Demo Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Acesso ao Sistema</h3>
+                <span class="close-modal" onclick="closeLoginModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form class="login-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="loginId">ID-Matrícula</label>
+                        <input type="text" id="loginId" name="id" placeholder="12345" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Senha</label>
+                        <input type="password" id="loginPassword" name="password" placeholder="••••••••" required>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="remember">
+                            <span class="checkmark"></span>
+                            Lembrar de mim
+                        </label>
+                        <a href="#" class="forgot-password">Esqueci a senha</a>
+                    </div>
+                    <button type="submit" class="login-btn">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Entrar no Sistema
+                    </button>
+                </form>
+                <div class="demo-notice">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Esta é uma demonstração. Use o ID-Matrícula e senha para acessar.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
